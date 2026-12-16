@@ -10,4 +10,4 @@
 
 # Thank you for visiting!
 <p>Have a wonderful day！</p>
-<p>Leave some anonymous messages / drawings here : https://sharkwithcoffee.straw.page/</p>
+<p>Leave some anonymous messages / drawings here : https://mobitastic.straw.page/</p>
