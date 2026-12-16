@@ -6,7 +6,7 @@
 <code style="color : name_color">Whispering to me is the best way to catch my attention, though I may be slow with replying if I'm AFK</code>
 <p>I'm not into roleplaying (anymore) and will most likely decline if someone asked to RP</p>
 <p>I can speak both English & Indonesian
-<p>♡ live laugh love OMORI, Ranfren, TBHK and HSR
+<p>♡ my current interests are Z.A.T.O., Project Hail Mary, Ranfren, Petit Planet, Nullscape, Sky: COTL
 
 # Thank you for visiting!
 <p>Have a wonderful day！</p>
